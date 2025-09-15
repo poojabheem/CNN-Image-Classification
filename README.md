@@ -43,7 +43,6 @@ cd CNN-Image-Classification
 Create and activate a virtual environment:
 
 bash
-Copy code
 python -m venv venv
 venv\Scripts\activate   # Windows
 # OR
@@ -51,13 +50,11 @@ source venv/bin/activate  # Mac/Linux
 Install dependencies:
 
 bash
-Copy code
 pip install -r requirements.txt
 🏋️ Train the Model
 Run:
 
 bash
-Copy code
 python train.py
 This will train the CNN for a few epochs and save the model at:
 
